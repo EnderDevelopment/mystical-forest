@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "bastdoor",
+  "version": "1.0.0",
+  "name": "Bast Door",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.bastdoor.BastDoorMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
